@@ -1,38 +1,38 @@
 # tamperscript-all
 
-A collection of Tampermonkey userscripts maintained by [@gqcdm](https://github.com/gqcdm).
+这是一个由 [@gqcdm](https://github.com/gqcdm) 维护的 Tampermonkey 脚本合集。
 
-## Scripts
+## 脚本列表
 
-### 1) JAVHD Full Video Auto Inline
-- Path: `javhd-full-video/JAVHD Full Video-1.0.0.user.js`
-- Purpose:
-  - Force full-source API fetch (`is_trailer=0`)
-  - Auto-pick highest quality source
-  - Replace inline player with full video playback
-  - Patch `.video-info__join` into direct best-quality download flow
-- Match: `*://*.javhd.*/*`
+### 1）JAVHD Full Video Auto Inline
+- 路径：`javhd-full-video/JAVHD Full Video-1.0.0.user.js`
+- 功能：
+  - 强制请求完整视频源（`is_trailer=0`）
+  - 自动选择最高画质
+  - 以内嵌播放器替换原播放器
+  - 将 `.video-info__join` 按钮改为最高画质直下
+- 匹配：`*://*.javhd.*/*`
 
-### 2) Linux.do Attachment Filename
-- Path: `linuxdo-attachment-filename/linuxdo-attachment-filename.user.js`
-- Purpose:
-  - Improve attachment filename handling on Linux.do pages
+### 2）Linux.do 附件文件名优化
+- 路径：`linuxdo-attachment-filename/linuxdo-attachment-filename.user.js`
+- 功能：
+  - 优化 Linux.do 页面中的附件文件名处理
 
-## Local Tests
+## 本地测试
 
-Run Node-based tests:
+可使用 Node 运行测试：
 
 ```bash
 node "javhd-full-video/JAVHD Full Video-1.0.0.test.js"
 node "linuxdo-attachment-filename/attachment-filename-linuxdo.test.js"
 ```
 
-## Install
+## 安装方式
 
-1. Install Tampermonkey in your browser.
-2. Open one `.user.js` file from this repo.
-3. Copy-paste into Tampermonkey and save.
+1. 浏览器安装 Tampermonkey。
+2. 打开本仓库中的 `.user.js` 文件。
+3. 复制到 Tampermonkey 并保存。
 
-## License
+## 许可证
 
-This repository is licensed under the terms in [`LICENSE`](./LICENSE).
+本仓库遵循 [`LICENSE`](./LICENSE) 中的许可条款。
